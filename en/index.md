@@ -12,6 +12,6 @@ AlmostOops is a physics puzzle game: drag, aim and release to get the hero to th
 
 **Does the app need an internet connection?** No, you can play fully offline.
 
-**How do I turn off sound or vibration?** Tap the sound and vibration buttons at the top of the home screen or the play screen.
+**How do I turn off sound or vibration?** Use the sound and vibration buttons on the home screen, or in the pause menu during a level.
 
 **Which languages are supported?** English and Vietnamese. The app follows your device language and uses English for other languages.
